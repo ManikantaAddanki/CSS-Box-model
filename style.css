@@ -1,0 +1,482 @@
+
+/* Universal Selector */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* Body Styling */
+
+body {
+    margin: 0;
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f0f4f8;
+}
+
+
+/* Main Heading */
+
+body > h1 {
+    text-align: center;
+
+    color: darkblue;
+}
+
+
+/* Section Styling */
+
+section {
+    margin: 30px 0;
+
+    padding: 20px;
+
+    border: 2px solid gray;
+
+    background-color: white;
+}
+
+
+section h2 {
+    color: #1565c0;
+}
+
+
+/* --------------------------------
+   Task 1: Simple Box
+-------------------------------- */
+
+.simple-box {
+
+    width: 300px;
+
+    height: 150px;
+
+    padding: 20px;
+
+    margin: 30px;
+
+    border: 5px solid blue;
+
+    background-color: lightblue;
+}
+
+
+/* --------------------------------
+   Task 2: Width and Height
+-------------------------------- */
+
+.parent-container {
+
+    width: 100%;
+
+    padding: 10px;
+
+    border: 4px solid black;
+
+    display: flex;
+
+    gap: 20px;
+}
+
+
+.box-one {
+
+    width: 40%;
+
+    height: 150px;
+
+    padding: 20px;
+
+    border: 4px solid green;
+
+    background-color: lightgreen;
+}
+
+
+.box-two {
+
+    width: 60%;
+
+    height: 200px;
+
+    padding: 20px;
+
+    border: 4px solid orange;
+
+    background-color: lightyellow;
+}
+
+
+/* --------------------------------
+   Task 3: Padding Practice
+-------------------------------- */
+
+.padding-container {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+.padding-box {
+
+    border: 3px solid purple;
+
+    background-color: lavender;
+}
+
+
+.padding-one {
+
+    padding: 10px;
+}
+
+
+.padding-two {
+
+    padding: 30px;
+}
+
+
+.padding-three {
+
+    padding: 50px;
+}
+
+
+/* --------------------------------
+   Task 4: Margin Collapse
+-------------------------------- */
+
+.margin-box-one {
+
+    padding: 20px;
+
+    margin-bottom: 40px;
+
+    background-color: lightcoral;
+}
+
+
+.margin-box-two {
+
+    padding: 20px;
+
+    margin-top: 60px;
+
+    background-color: lightseagreen;
+}
+
+
+/* --------------------------------
+   Task 5: Border Styles
+-------------------------------- */
+
+.border-container {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+.border-box {
+
+    width: 200px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: whitesmoke;
+}
+
+
+.solid-border {
+
+    border: 5px solid red;
+}
+
+
+.dotted-border {
+
+    border: 6px dotted blue;
+}
+
+
+.dashed-border {
+
+    border: 8px dashed green;
+}
+
+
+/* --------------------------------
+   Task 6: Box Model Calculation
+-------------------------------- */
+
+.calculation-box {
+
+    width: 400px;
+
+    padding: 20px;
+
+    border: 5px solid brown;
+
+    margin: 10px;
+
+    background-color: bisque;
+}
+
+
+/* --------------------------------
+   Task 7: Responsive Box
+-------------------------------- */
+
+.responsive-box {
+
+    width: 80%;
+
+    min-height: 150px;
+
+    padding: 5%;
+
+    margin: 20px auto;
+
+    border: 5px solid teal;
+
+    background-color: lightcyan;
+}
+
+
+/* --------------------------------
+   Task 8: Nested Boxes
+-------------------------------- */
+
+.outer-box {
+
+    width: 90%;
+
+    padding: 40px;
+
+    margin: auto;
+
+    border: 6px solid navy;
+
+    background-color: lightblue;
+}
+
+
+.middle-box {
+
+    width: 90%;
+
+    padding: 30px;
+
+    margin: 20px auto;
+
+    border: 5px solid green;
+
+    background-color: lightgreen;
+}
+
+
+.inner-box {
+
+    width: 90%;
+
+    padding: 20px;
+
+    margin: 20px auto;
+
+    border: 4px solid red;
+
+    background-color: lightpink;
+}
+
+
+/* --------------------------------
+   Task 9: Padding and Margin
+-------------------------------- */
+
+.card-container {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    border: 5px solid black;
+
+    flex-wrap: wrap;
+}
+
+
+.card {
+
+    flex: 1;
+
+    min-width: 200px;
+
+    padding: 25px;
+
+    margin: 10px;
+
+    border: 3px solid blue;
+
+    background-color: lightblue;
+}
+
+
+/* --------------------------------
+   Task 10: Advanced Box Model
+-------------------------------- */
+
+.website {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    border: 4px solid black;
+
+    background-color: white;
+}
+
+
+/* Header */
+
+header {
+
+    padding: 30px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: darkblue;
+}
+
+
+/* Main Content */
+
+main {
+
+    padding: 30px;
+}
+
+
+.content {
+
+    padding: 25px;
+
+    margin: 20px;
+
+    border: 3px solid gray;
+}
+
+
+/* Image */
+
+.content img {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 500px;
+
+    height: auto;
+
+    padding: 5px;
+
+    margin: 20px auto;
+
+    border: 3px solid black;
+}
+
+
+/* Button */
+
+button {
+
+    padding: 12px 25px;
+
+    margin-top: 15px;
+
+    border: 3px solid darkblue;
+
+    color: white;
+
+    background-color: blue;
+
+    cursor: pointer;
+}
+
+
+/* Footer */
+
+footer {
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    background-color: black;
+}
+
+
+/* --------------------------------
+   Responsive Design
+-------------------------------- */
+
+@media screen and (max-width: 600px) {
+
+    body {
+
+        padding: 10px;
+    }
+
+
+    .parent-container {
+
+        flex-direction: column;
+    }
+
+
+    .box-one,
+    .box-two {
+
+        width: 100%;
+    }
+
+
+    .simple-box,
+    .calculation-box {
+
+        width: 100%;
+
+        height: auto;
+
+        margin: 15px 0;
+    }
+
+
+    .responsive-box {
+
+        width: 100%;
+    }
+
+}
+
